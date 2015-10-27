@@ -7,5 +7,5 @@
 
 ## Desenvolvimento de um website sobre receitas
 
-* Requisitos
+* [Requisitos](https://github.com/willwfsp/receitas-app/wiki/Requisitos)
 * Instalação
