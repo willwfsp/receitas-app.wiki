@@ -1,0 +1,1 @@
+[Ir para Home](https://github.com/willwfsp/receitas-app/wiki/Requisitos)
